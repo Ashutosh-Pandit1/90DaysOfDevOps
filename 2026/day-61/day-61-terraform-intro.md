@@ -62,8 +62,8 @@ It can expose secrets (like passwords, keys, or tokens) in plain text and histor
 
 I have modifed the tag from "TerraWeek-Day1" to "TerraWeek-Modified" and after terraform apply , the changes is visible on console
 
-~ means modified in-place
-+ means create
-- means destroy
+"~" means modified in-place
+"+" means create
+"-" means destroy
 
 ![terraform-modify](image-7.png)
